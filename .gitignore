@@ -1,0 +1,7 @@
+data/image_set/
+CLAUDE.md
+.idea/
+data/synthetic/
+__pycache__/
+.venv/
+.ipynb_checkpoints/
