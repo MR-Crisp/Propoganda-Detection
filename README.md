@@ -18,7 +18,7 @@ This is a final-year project for BSc Computer Science and AI at Queen Mary Unive
 
 To give the model more training examples, especially for the rarer techniques, I have created a synthetic meme set.
 
-- **How they are made:** Claude writes each caption, its technique labels and a description of the picture. Canva generates a text-free picture from that description. `src/synthetic.py` then lays the caption out on the picture and saves a 720x720 JPEG (the median size of the real memes).
+- **How they are made:** Claude writes each caption, its technique labels and a description of the picture. Canva generates a text-free picture from that description. A Python script then lays the caption out on the picture and saves a 720x720 JPEG (the median size of the real memes).
 - **Size:** 203 memes so far, using all 15 target techniques, about 2.7 techniques per meme.
 - **Topics:** a wide range, including politics, elections, war, revolution, empire, advertising, news media, social media, schools, cults, sport, health, climate, technology and the economy, in modern and historical styles.
 - **Looks like real memes:** each meme gets one of five layouts copied from the real dataset (classic top/bottom caption, tweet-style white caption bar, poster strip, speech bubble and quote card), plus things real memes pick up from sharing, such as page watermarks, phone status bars and low-quality re-saves. This stops the model learning to spot synthetic memes by their style instead of their techniques.
